@@ -246,7 +246,7 @@ polyp-detection-detectron2/
 ## 👨‍💻 Contributor
 
 **Anirudha Kumar Sahu**  
-Machine Learning & Biomedical AI Researcher  
+Ph.D in Cancer Biology, BITS Pilani  
 
 ---
 
@@ -261,7 +261,6 @@ Machine Learning & Biomedical AI Researcher
 ## 📜 License
 
 Dataset license: As specified on Kaggle  
-Code: MIT License (update as needed)
 
 ---
 
