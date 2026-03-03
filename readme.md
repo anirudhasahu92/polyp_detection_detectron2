@@ -11,6 +11,14 @@ This repository implements a complete deep learning pipeline:
 - Inference & visualization
 - Model export and configuration saving
 
+Without segmentation (bgr image)
+
+![bgr image](img1.png)
+
+Model predicting polyps on the image
+
+![model prediction](img2.png) 
+
 ---
 
 ## 📌 Project Overview
